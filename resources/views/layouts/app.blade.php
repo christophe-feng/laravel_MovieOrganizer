@@ -8,9 +8,9 @@
     <script src="https://cdn.tailwindcss.com"></script>
 </head>
 
-<body class="bg-gray-100 text-gray-800 antialiased min-h-screen">
+<body class="bg-gray-100 text-gray-800 antialiased min-h-screen flex flex-col">
     <!-- 上半部內容包裹區 -->
-    <div>
+    <div class="flex-grow">
         <!-- 頂部導航 -->
         <nav class="bg-white shadow-sm border-b border-gray-200">
             <div class="max-w-6xl mx-auto px-4 py-4 flex justify-between items-center">
